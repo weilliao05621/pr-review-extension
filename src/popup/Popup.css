@@ -1,38 +1,199 @@
 .popup {
-	width: 300px;
+	width: 360px;
 	padding: 16px;
 	font-family: system-ui, -apple-system, sans-serif;
-	text-align: center;
+	color: #e0e0e0;
+	background-color: #1e1e1e;
 }
 
 .popup h1 {
-	font-size: 1.4em;
-	margin: 0 0 4px;
+	font-size: 1.3em;
+	margin: 0 0 12px;
+	text-align: center;
 }
 
-.popup p {
-	color: #888;
-	margin: 0 0 16px;
-	font-size: 0.9em;
-}
-
-.card {
-	padding: 8px;
-}
-
-button {
+/* Token Settings */
+.token-settings {
+	margin-bottom: 16px;
+	border: 1px solid #333;
 	border-radius: 8px;
+	overflow: hidden;
+}
+
+.settings-toggle {
+	width: 100%;
+	display: flex;
+	align-items: center;
+	gap: 8px;
+	padding: 8px 12px;
+	background: #2a2a2a;
+	border: none;
+	color: #e0e0e0;
+	font-size: 0.85em;
+	cursor: pointer;
+	text-align: left;
+}
+
+.settings-toggle:hover {
+	background: #333;
+}
+
+.token-status {
+	margin-left: auto;
+	font-size: 0.8em;
+}
+
+.token-saved {
+	color: #4caf50;
+}
+
+.settings-panel {
+	padding: 12px;
+	border-top: 1px solid #333;
+}
+
+.settings-panel label {
+	display: block;
+	font-size: 0.8em;
+	color: #aaa;
+	margin-bottom: 6px;
+}
+
+.token-input-row {
+	display: flex;
+	gap: 6px;
+	margin-bottom: 8px;
+}
+
+.token-input-row input {
+	flex: 1;
+	padding: 6px 8px;
+	border: 1px solid #444;
+	border-radius: 4px;
+	background: #2a2a2a;
+	color: #e0e0e0;
+	font-size: 0.85em;
+	font-family: monospace;
+}
+
+.token-input-row input:focus {
+	outline: none;
+	border-color: #646cff;
+}
+
+.token-actions {
+	display: flex;
+	gap: 6px;
+}
+
+/* Fetch Panel */
+.fetch-panel {
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	gap: 10px;
+}
+
+.pr-info {
+	margin: 0;
+	font-size: 0.9em;
+	color: #ccc;
+}
+
+.status {
+	margin: 0;
+	font-size: 0.85em;
+	color: #aaa;
+}
+
+.status.loading {
+	color: #64b5f6;
+}
+
+.status.error {
+	color: #ef5350;
+}
+
+.status.success {
+	color: #4caf50;
+}
+
+.hint {
+	margin: 0;
+	font-size: 0.8em;
+	color: #888;
+}
+
+.confirm-actions {
+	display: flex;
+	gap: 8px;
+}
+
+/* Buttons */
+.btn-primary,
+.btn-secondary,
+.btn-danger,
+.btn-icon {
+	padding: 6px 14px;
+	border-radius: 6px;
 	border: 1px solid transparent;
-	padding: 8px 16px;
-	font-size: 1em;
+	font-size: 0.85em;
 	font-weight: 500;
 	font-family: inherit;
-	background-color: #1a1a1a;
-	color: #fff;
 	cursor: pointer;
-	transition: border-color 0.25s;
+	transition:
+		background-color 0.2s,
+		border-color 0.2s;
 }
 
-button:hover {
+.btn-primary {
+	background: #646cff;
+	color: #fff;
+}
+
+.btn-primary:hover {
+	background: #535bf2;
+}
+
+.btn-primary:disabled {
+	background: #444;
+	color: #888;
+	cursor: not-allowed;
+}
+
+.btn-secondary {
+	background: #2a2a2a;
+	color: #e0e0e0;
+	border-color: #444;
+}
+
+.btn-secondary:hover {
 	border-color: #646cff;
+}
+
+.btn-danger {
+	background: #2a2a2a;
+	color: #ef5350;
+	border-color: #444;
+}
+
+.btn-danger:hover {
+	border-color: #ef5350;
+}
+
+.btn-icon {
+	background: #2a2a2a;
+	color: #aaa;
+	border-color: #444;
+	padding: 6px 8px;
+	font-size: 0.75em;
+}
+
+.btn-icon:hover {
+	border-color: #646cff;
+}
+
+.btn-large {
+	padding: 10px 20px;
+	font-size: 0.95em;
 }
